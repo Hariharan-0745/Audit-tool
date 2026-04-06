@@ -27,6 +27,18 @@ app.use(cors({
 }));
 app.use(express.json());
 
+app.get('/', (req, res) => {
+    res.send('Digital Audit Backend is running 🚀');
+});
+
+app.get('/api/health', (req, res) => {
+    res.json({
+        status: 'OK',
+        message: 'Server is running',
+        uptime: process.uptime()
+    });
+});
+
 app.use('/api/auth', authRoutes);
 app.use('/api/audits', auditRoutes);
 app.use('/api/vendors', vendorRoutes);
