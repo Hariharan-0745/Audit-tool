@@ -96,6 +96,4 @@ npm run dev
 - `/api/vendors/*` - Vendor management routes
 - `/api/vendor-self/*` - Vendor self-service routes
 
-## License
-
-ISC
+PROJECT DONE BY HARIHARAN ❤️
